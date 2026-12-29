@@ -56,5 +56,4 @@ RUN --mount=type=bind,target=/src \
 # Final parameters
 #
 WORKDIR     /
-# Numeric, so runAsNonRoot can verify it
 USER        "${APP_UID}"
